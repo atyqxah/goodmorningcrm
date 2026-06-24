@@ -1,0 +1,59 @@
+{
+  "cookies": [
+    {
+      "name": "_ga",
+      "value": "GA1.1.1821691429.1764903863",
+      "domain": ".thedgroup.com.my",
+      "path": "/",
+      "expires": 1799463863.000811,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_hjSessionUser_3841388",
+      "value": "eyJpZCI6ImQ1YTNkMjYwLTNkMTItNTk4Yy05MDY3LWViYzZkZDA4MmY5NCIsImNyZWF0ZWQiOjE3NjQ5MDM4NjMzMTQsImV4aXN0aW5nIjpmYWxzZX0=",
+      "domain": ".thedgroup.com.my",
+      "path": "/",
+      "expires": 1796439863,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_hjSession_3841388",
+      "value": "eyJpZCI6ImM4NjhlOGZkLTc1YzEtNGM2ZC05NWYyLTIzZGRlNDlhZTdlOCIsImMiOjE3NjQ5MDM4NjMzMTUsInMiOjAsInIiOjAsInNiIjowLCJzciI6MCwic2UiOjAsImZzIjoxLCJzcCI6MX0=",
+      "domain": ".thedgroup.com.my",
+      "path": "/",
+      "expires": 1764905663,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga_QGH1EPXLVM",
+      "value": "GS2.1.s1764903862$o1$g1$t1764903866$j56$l0$h0",
+      "domain": ".thedgroup.com.my",
+      "path": "/",
+      "expires": 1799463866.751054,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://sb-goodmorning.thedgroup.com.my",
+      "localStorage": [
+        {
+          "name": "language",
+          "value": "en"
+        },
+        {
+          "name": "user-token",
+          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI4NGU3ODQ2NS0xYjVjLTRiYTMtOWMxMi0xNjQ3YTQzYmVjYTMiLCJjb21Vc2VySWQiOiJjMzgzM2ZkNS1hMmJhLTRjN2QtODQyMi1jZmU3YjkxMWEwMmYiLCJjb21wYW55SWQiOiI1NGU5MzkyMy0zNTI2LTQyMGYtOGM4MC02ODY1MmJjNzczOTgiLCJyb2xlIjoiQ09OU1VNRVIiLCJwcm9maWxlSW5mbyI6bnVsbCwicmV0YWlsZXJJZHMiOltdLCJwcm9tb3RlcklkcyI6W10sImRzcklkIjpudWxsLCJzdGF0dXMiOiJBQ1RJVkUiLCJjaGFubmVsX3NvdXJjZSI6eyJtYXJrZXRpbmciOm51bGx9LCJpYXQiOjE3NjQ5MDM4ODMsImtleSI6IjhGZ3BCb2l5dWJSanl3TG1SalMycmRnY2JkY01HN0dmIn0.ht3VzYmm1yssj24hTJwbKKYFQy3xW9igTBsp_JqCppk"
+        }
+      ]
+    }
+  ]
+}

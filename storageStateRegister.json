@@ -1,0 +1,63 @@
+{
+  "cookies": [
+    {
+      "name": "_ga",
+      "value": "GA1.1.875669613.1764818425",
+      "domain": ".thedgroup.com.my",
+      "path": "/",
+      "expires": 1799378425.335535,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_hjSessionUser_3841388",
+      "value": "eyJpZCI6IjRlMTlhOWY0LWZjMzktNTI5ZC1iMWM1LTA5ZjRmODdlNTJlNCIsImNyZWF0ZWQiOjE3NjQ4MTg0MjU1NjEsImV4aXN0aW5nIjp0cnVlfQ==",
+      "domain": ".thedgroup.com.my",
+      "path": "/",
+      "expires": 1796354425,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_hjSession_3841388",
+      "value": "eyJpZCI6IjQxODY5YTY5LWRlNjQtNDJhMC05Mjg2LTNhMjNkOWMxOTkzMyIsImMiOjE3NjQ4MTg0MjU1NjIsInMiOjEsInIiOjEsInNiIjowLCJzciI6MCwic2UiOjAsImZzIjoxLCJzcCI6MH0=",
+      "domain": ".thedgroup.com.my",
+      "path": "/",
+      "expires": 1764820262,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga_QGH1EPXLVM",
+      "value": "GS2.1.s1764818425$o1$g1$t1764818434$j51$l0$h0",
+      "domain": ".thedgroup.com.my",
+      "path": "/",
+      "expires": 1799378434.190787,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://sb-goodmorning.thedgroup.com.my",
+      "localStorage": [
+        {
+          "name": "language",
+          "value": "en"
+        },
+        {
+          "name": "hjActiveViewportIds",
+          "value": "[{\"id\":\"b97049f1-e160-4a9a-8899-46859b79b899\",\"expireTimestamp\":1764840026228}]"
+        },
+        {
+          "name": "user-token",
+          "value": "undefined"
+        }
+      ]
+    }
+  ]
+}
